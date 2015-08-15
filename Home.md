@@ -40,3 +40,4 @@ Html: Takes pure html
   Ability to toggle all console.logs(create a function and output the consoles in there) for dev mode.
   Extend it (add events)
   Click outside and close
+  Add ability to put in custom bg color
